@@ -1,6 +1,10 @@
 body{
     background: linear-gradient( ivory, rgb(207, 230, 238))
-}    
+}   
+
+a{
+    text-decoration: none;
+}
 
 h1{
     color: darkblue;
